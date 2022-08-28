@@ -15,6 +15,14 @@ const routes: Routes = [
     path: 'joydi',
     loadChildren: () => import('./features/joydi/joydi.module').then(mod => mod.JoydiModule),
   },
+  {
+    path: 'goaway',
+    loadChildren: () => import('./features/goaway/goaway.module').then(mod => mod.GoawayModule),
+  },
+  {
+    path: '**',
+    redirectTo: '',
+  },
 ];
 
 @NgModule({
