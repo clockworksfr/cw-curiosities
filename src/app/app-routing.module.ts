@@ -28,6 +28,10 @@ const routes: Routes = [
     loadChildren: () => import('./features/capsule/capsule.module').then(mod => mod.CapsuleModule),
   },
   {
+    path: 'minuscortex',
+    loadChildren: () => import('./features/minuscortex/minuscortex.module').then(mod => mod.MinuscortexModule),
+  },
+  {
     path: '**',
     redirectTo: '',
   },

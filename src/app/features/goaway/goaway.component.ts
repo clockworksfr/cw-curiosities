@@ -51,6 +51,7 @@ export class GoawayComponent implements OnInit {
 
       if (!this.audioPlaying) {
         const audioContext = new window.AudioContext();
+        audioContext.resume();
         this.gain = audioContext.createGain();
         this.gain.connect(audioContext.destination);
         fetch('../../../assets/goaway/goaway.mp3').then((resp) => {
@@ -60,7 +61,6 @@ export class GoawayComponent implements OnInit {
               const track = audioContext.createBufferSource();
               track.buffer = abuffer;
               track.connect(this.gain);
-              audioContext.resume();
               track.loop = true;
               track.start();
             });
