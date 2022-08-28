@@ -22,10 +22,7 @@ export class GoawayComponent implements OnInit {
 
   ngOnInit(): void {
     this.audio = new Audio();
-    this.audio.src = '../../../assets/goaway/goaway.wav';
     this.audio.load();
-    // this.audio.volume = 0.5;
-    // this.audio.loop = true;
   }
 
   @HostListener('mousemove', ['$event']) onMouseMove(event) {

@@ -4,6 +4,7 @@ import {FlipflopComponent} from './flipflop.component';
 
 const routes: Routes = [{
   path: '',
+  title: 'Which flip flop are you? | Dr.Clockworks\' Cabinet of Curiosities',
   component: FlipflopComponent
 }];
 

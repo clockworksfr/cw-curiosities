@@ -24,6 +24,10 @@ const routes: Routes = [
     loadChildren: () => import('./features/flipflop/flipflop.module').then(mod => mod.FlipflopModule),
   },
   {
+    path: 'capsule',
+    loadChildren: () => import('./features/capsule/capsule.module').then(mod => mod.CapsuleModule),
+  },
+  {
     path: '**',
     redirectTo: '',
   },
