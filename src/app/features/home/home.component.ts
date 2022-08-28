@@ -15,7 +15,7 @@ export class HomeComponent implements OnInit {
   }
 
   showCuriosity() {
-    const routes = this.router.config.filter(route => route.path)
+    const routes = this.router.config.filter(route => route.path && route.path !== '**');
     const random = Math.random();
     const randomIndex = Math.floor(random * routes.length);
     const randomRoute = routes[randomIndex];

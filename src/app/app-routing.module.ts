@@ -20,6 +20,10 @@ const routes: Routes = [
     loadChildren: () => import('./features/goaway/goaway.module').then(mod => mod.GoawayModule),
   },
   {
+    path: 'flipflop',
+    loadChildren: () => import('./features/flipflop/flipflop.module').then(mod => mod.FlipflopModule),
+  },
+  {
     path: '**',
     redirectTo: '',
   },
