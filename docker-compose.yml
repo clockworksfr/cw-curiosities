@@ -1,0 +1,11 @@
+version: '3.5'
+
+services:
+  web:
+    build:
+      context: ./.docker/
+    volumes:
+    - .:/home/node
+    ports:
+    - ${NG_APP_PORT}:4200
+    - ${NG_KARMA_PORT}:9876
