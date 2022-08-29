@@ -61,3 +61,8 @@ import 'zone.js/dist/zone'; // Included with Angular CLI.
 /***************************************************************************************************
  * APPLICATION IMPORTS
  */
+import 'pathseg';
+import decomp from 'poly-decomp';
+// @ts-ignore
+window.decomp = decomp;
+

@@ -88,7 +88,6 @@ export class CapsuleComponent implements AfterViewInit {
 
     // add all of the bodies to the world
     Matter.Composite.add(this.engine.world, [ground, wallLeft, wallRight]);
-    Matter.Composite.add(this.engine.world, [ground, wallLeft, wallRight]);
 
     // add mouse control
     this.mouse = Matter.Mouse.create(render.canvas);

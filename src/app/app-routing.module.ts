@@ -32,6 +32,10 @@ const routes: Routes = [
     loadChildren: () => import('./features/minuscortex/minuscortex.module').then(mod => mod.MinuscortexModule),
   },
   {
+    path: 'bacon',
+    loadChildren: () => import('./features/bacon/bacon.module').then(mod => mod.BaconModule),
+  },
+  {
     path: '**',
     redirectTo: '',
   },
