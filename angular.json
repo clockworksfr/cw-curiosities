@@ -3,7 +3,7 @@
   "version": 1,
   "newProjectRoot": "projects",
   "projects": {
-    "cw-curiosity": {
+    "cw-curiosities": {
       "projectType": "application",
       "schematics": {
         "@schematics/angular:component": {
@@ -20,7 +20,7 @@
         "build": {
           "builder": "@angular-devkit/build-angular:browser",
           "options": {
-            "outputPath": "dist/cw-curiosity",
+            "outputPath": "dist/cw-curiosities",
             "index": "src/index.html",
             "main": "src/main.ts",
             "polyfills": "src/polyfills.ts",
@@ -72,10 +72,10 @@
           "builder": "@angular-devkit/build-angular:dev-server",
           "configurations": {
             "production": {
-              "browserTarget": "cw-curiosity:build:production"
+              "browserTarget": "cw-curiosities:build:production"
             },
             "development": {
-              "browserTarget": "cw-curiosity:build:development"
+              "browserTarget": "cw-curiosities:build:development"
             }
           },
           "defaultConfiguration": "development"
@@ -83,7 +83,7 @@
         "extract-i18n": {
           "builder": "@angular-devkit/build-angular:extract-i18n",
           "options": {
-            "browserTarget": "cw-curiosity:build"
+            "browserTarget": "cw-curiosities:build"
           }
         },
         "test": {
@@ -119,7 +119,7 @@
         },
       }
     }},
-  "defaultProject": "cw-curiosity",
+  "defaultProject": "cw-curiosities",
   "cli": {
     "analytics": false
   }

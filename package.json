@@ -1,6 +1,6 @@
 {
-  "name": "cw-curiosity",
-  "version": "1.0.0",
+  "name": "cw-curiosities",
+  "version": "1.0.1",
   "scripts": {
     "ng": "ng",
     "start": "ng serve",
