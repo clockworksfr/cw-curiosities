@@ -36,6 +36,10 @@ const routes: Routes = [
     loadChildren: () => import('./features/bacon/bacon.module').then(mod => mod.BaconModule),
   },
   {
+    path: 'wip',
+    loadChildren: () => import('./features/wip/wip.module').then(mod => mod.WipModule),
+  },
+  {
     path: '**',
     redirectTo: '',
   },
